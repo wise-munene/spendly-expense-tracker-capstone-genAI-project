@@ -1,16 +1,49 @@
-# React + Vite
+# 💸 Spendly — Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, modern expense tracker built with React. Track your monthly spending, visualize it with charts, and stay on top of your finances.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Add & delete expenses** with name, amount, category, date, and notes
+- **Monthly navigation** — browse any past month
+- **Stats dashboard** — total spent, transaction count, top category, daily average
+- **Month-over-month comparison** — see if you're spending more or less than last month
+- **Pie chart** — spending breakdown by category
+- **Bar chart** — daily spending pattern across the month
+- **Category filter** — filter the expense list by category
+- **Persistent storage** — all data saved to localStorage, survives page refreshes
+- **Fully responsive** — works on mobile and desktop
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 18** — UI framework
+- **Vite** — build tool and dev server
+- **Recharts** — pie and bar charts
+- **Lucide React** — icons
+- **localStorage** — data persistence (no backend needed)
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+- Node.js v18 or higher
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/wise-munene/spendly-expense-tracker-capstone-genAI-project.git
+cd spendly-expense-tracker-capstone-genAI-project
+npm install
+npm run dev
+```
+
+The app runs at **http://localhost:5173**
+
+## 🧠 AI Prompt Journal
+
+This project was built using AI assistance as part of the Moringa School AIDV capstone. See [TOOLKIT.md](./TOOLKIT.md) for the full prompt journal, reflections, and learning documentation.
+
+## 📄 License
+
+MIT
+
