@@ -1,0 +1,86 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0a0a0a;
+  --bg-2: #111111;
+  --bg-3: #1a1a1a;
+  --bg-4: #222222;
+  --border: #2a2a2a;
+  --border-hover: #3a3a3a;
+  --text: #f0f0f0;
+  --text-2: #888888;
+  --text-3: #555555;
+  --accent: #c8f135;
+  --accent-2: #a8d020;
+  --accent-dim: rgba(200, 241, 53, 0.12);
+  --accent-dim-2: rgba(200, 241, 53, 0.06);
+  --red: #ff5c5c;
+  --red-dim: rgba(255, 92, 92, 0.12);
+  --blue: #5c9fff;
+  --blue-dim: rgba(92, 159, 255, 0.12);
+  --orange: #ff9f5c;
+  --orange-dim: rgba(255, 159, 92, 0.12);
+  --purple: #b45cff;
+  --purple-dim: rgba(180, 92, 255, 0.12);
+  --pink: #ff5cb4;
+  --pink-dim: rgba(255, 92, 180, 0.12);
+  --teal: #5cffd4;
+  --teal-dim: rgba(92, 255, 212, 0.12);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-xs: 6px;
+  --font-display: 'Syne', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+  --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-display);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-2); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--border-hover); }
+
+/* Animations */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-12px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.fade-up { animation: fadeUp 0.4s cubic-bezier(0.4, 0, 0.2, 1) both; }
+.fade-in { animation: fadeIn 0.3s ease both; }
+
+input, select, textarea, button {
+  font-family: var(--font-display);
+}
